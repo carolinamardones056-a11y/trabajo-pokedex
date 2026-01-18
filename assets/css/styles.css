@@ -1,0 +1,12 @@
+.card-img-top {
+  object-fit: contain;
+  height: 200px;
+}
+
+.badge {
+  letter-spacing: 0.06em;
+}
+
+#search {
+  min-width: 240px;
+}

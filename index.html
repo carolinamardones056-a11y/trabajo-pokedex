@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Pokédex</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/styles.css" />
+</head>
+<body>
+  <main class="container py-4">
+    <div class="d-flex flex-column flex-sm-row justify-content-between align-items-sm-center gap-3 mb-3">
+      <h1 class="h3 mb-0">Pokédex</h1>
+
+      <div class="d-flex gap-2 align-items-center">
+        <input id="search"
+               class="form-control"
+               placeholder="Buscar por nombre..."
+               aria-label="Buscar por nombre">
+        <button id="btnReload" class="btn btn-outline-secondary" type="button">
+          Recargar
+        </button>
+      </div>
+    </div>
+
+    <div id="alert" class="alert alert-danger" hidden role="alert"></div>
+
+    <div id="loader" class="alert alert-secondary d-flex align-items-center gap-2" hidden>
+      <div class="spinner-border spinner-border-sm" role="status" aria-hidden="true"></div>
+      <span>Cargando Pokémon…</span>
+    </div>
+
+    <div id="grid" class="row g-4"></div>
+  </main>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="assets/js/app.js"></script>
+</body>
+</html>
